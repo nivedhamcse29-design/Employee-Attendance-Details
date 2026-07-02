@@ -1,0 +1,19 @@
+
+h1 {
+    text-align: center;
+    color: rgb(72, 24, 205);
+    border-bottom: 3px solid #3d454a;
+    padding-bottom: 10px;
+}
+
+
+/* Navigation links */
+a {
+    display: inline-block;
+    margin-right: 15px;
+    padding: 6px 14px;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 10px;
+}
